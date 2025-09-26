@@ -1,0 +1,61 @@
+.promo-subscribe-wrapper {
+  width: 100%;
+  margin-top: 100px;
+}
+
+.gaming-banner {
+  background-color: rgb(230,233,242);
+  
+}
+
+.gaming-img {
+  max-height: 220px;
+  object-fit: contain;
+}
+
+.gaming-text h2 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-align: center;
+  color: rgb(55,65,81);
+}
+
+.start-button {
+  background-color: #e65519;
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 40px;
+  margin-left: 180px;
+  margin-top:20px;
+}
+
+
+.subscribe-box {
+  max-width: 700px;
+  margin: auto;
+}
+
+.subscribe-input {
+  width: 80%;
+  border-radius: 7px 0 0 6px;
+  border: 1px solid #ddd;
+  height: 60px;
+  margin-top: 30px;
+}
+
+.subscribe-btn {
+  background-color: #e65519;
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 40px;
+  margin-top: 30px;
+}
+.sub h2{
+margin-top: 50px;
+color: rgb(55,65,81);
+}

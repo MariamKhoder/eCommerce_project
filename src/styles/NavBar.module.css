@@ -1,0 +1,13 @@
+.fs-12{
+    font-size: 12px;
+}
+.pad{
+    font-size: .75rem;
+    line-height: 1rem;
+    padding-top: .375rem;
+    padding-bottom: .375rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border-width: 1px;
+    border-radius: 9999px;
+}
