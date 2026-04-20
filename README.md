@@ -1,12 +1,18 @@
-# React + Vite
+Quick Start - eCommerce Platform
+A dynamic and responsive eCommerce web application built with React.js. This project demonstrates full-stack frontend capabilities, including complex state management, dynamic product routing, and integration with backend services.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Core Functionalities
+Shopping Cart System: Developed a robust cart logic allowing users to add, remove, and update product quantities with persistent state.
 
-Currently, two official plugins are available:
+Product Catalog: Features dynamic filtering and category-based navigation for a seamless shopping experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Responsive Interface: Built with a mobile-first approach to ensure compatibility across all devices and screen sizes.
 
-## Expanding the ESLint configuration
+Technical Stack
+Library: React.js
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Styling: Bootstrap 5 / CSS3
+
+State Management: React Hooks (useState, useEffect)
+
+Build Tool: Vite
